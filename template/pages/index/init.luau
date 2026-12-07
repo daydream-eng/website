@@ -29,40 +29,39 @@ return function(
 			script { defer = true, src = site_url "assets/scripts/newsletter_signup.js" }
 		},
 		header = {
-			h1 "Always dig down.",
-			p "Cavey is a sandbox with the chill cave-spelunking heart of Minecraft's beta era.",
-			p "No combat, no quests, just the core loop: dig kilometres deep, layer buffs from your tools, gems, and cooking, and perfect a productive, ever-expanding base with every haul.",
+			h1 "Welcome home.",
+			p "Cavey is a laid-back sandbox built around peaceful (but challenging!) cave spelunking.",
+			p "Pick gems and ores from incredible caves, layer buffs from metals, gems & cooking, and grow your base everytime you play.",
 			p_box {
-				"The ",
+				"The game is currently in ",
 				a {
 					href = site_url "dev",
-					text = "2026 alpha"
+					text = "pre-alpha"
 				},
-				" will be announced in the ",
+				",  but you can ",
 				a {
 					href = site_url "news",
-					text = "newsletter"
+					text = "join the newsletter"
 				},
-				"."
+				" for updates."
 			},
 			newsletter_signup {
 				placeholder = "Enter your email address",
-				action = "Get monthly news"
+				action = "Get news updates"
 			}
 		},
 		main = {
-			h2 "Caves that go kilometres deep.",
+			h2 "A new world awaits!",
+			p "Reject realism; the fantastical and surreal terrain of Cavey is a blank canvas that's all yours to play with :)",
 			p "Beneath a quiet surface, the ground opens into massive chambers lit only by the glow of magma and the glint of crystals. \
-				The deeper you go, the rarer the materials - but you'll have to pay attention to find them.",
-			p "Nothing's hunting you down here. The real hazards are long falls, explosive veins, fire, drowning, and \
-				darkness that punishes you for under-packing torches.",
-				
-			h2 "Progression that doesn't end early.",
-			p "Cavey was made for the players who hit diamond and stopped. Your crafting splits into multiple parallel \
-				progressions that stack up, giving you more reasons to build your base and head back underground.", 
-			p "Tools come with trade-offs: more durability, wider block range, or special effects like magnetism. \
-				Gemstones add fortune effects that boost block drops. Cooked food doesn't just refill you; it stacks temporary \
-				buffs on top — extra speed, mining impact, damage absorption, or even carrots that let you see in the dark.",
+				The deeper you go, the rarer the materials... and the more you'll have to plan ahead and balance resources.",
+
+			h2 "Wide, slow-burn progression.",
+			p "Cavey gives you plenty to do in bite-sized chunks of progression, linked into a satisfyingly complex web of crafting, \
+			    base-building, smithing, farming and cooking.",
+			p "Choose the buildout and tools that excite you! Extra durability, wider block range, or special effects like magnetism. \
+				Gemstones add fortune effects that boost block drops. Try cooking multiple kinds of food for different temporary \
+				buffs on top; extra speed, mining impact, damage absorption, or even carrots that let you see in the dark.",
 
 			gallery {
 				images = {
@@ -71,18 +70,18 @@ return function(
 					{ src = site_url "assets/images/galleries/morning_cliff.jpg", alt = "Steep hills bathed in morning sun" }
 				}
 			},
-			
-			h2 "Build because you want to.",
-			p "Up top, Cavey leaves you alone. There are no quests, no dungeons, no NPCs to please. Just you, your materials, and \
-				the awesome, alien terrain Beta Minecraft was known for.",
-			p "Building works at sub-metre resolution, so you can shape fine details like never before. Coloured lighting mixes \
-				and bounces across surfaces in real time. Multiple objects fit in a single block, so rooms hold detail most games flatten.",
-				
-			h2 "Solo or with a few friends.",
-			p "Cavey supports co-op for small groups. Bring a couple of people and get to work digging, and build your home base together.",
-			p "Or, play alone and keep the world to yourself. Steam Deck support is first-class, so you can settle into a long descent on \
-				the couch.",
-			
+
+			h2 "An overhauled building system.",
+			p "In Cavey, voxels are 2x smaller at 0.5m, so you can shape fine details with any block type like never before. \
+			    Plus, see more of your builds at once with a 1024x1024 play area and infinite world generation.",
+
+			p "Dynamic sun shadows, coloured light sources, and bounce lighting paint every surface in real time. \
+			    What's more, multiple objects can fit around each other, all within the same grid space.",
+
+			h2 "Play anywhere, with anyone!",
+			p "Bring a couple of friends with multiplayer and get to work digging and building a forever world together.",
+			p "Or, play alone on your couch! Steam Deck support is first-class, so you can take your world wherever you go.",
+
 			gallery {
 				images = {
 					{ src = site_url "assets/images/galleries/morning_lake.jpg", alt = "A lake in the morning light" },
@@ -97,12 +96,9 @@ return function(
 				a {
 					href = site_url "dev",
 					text = "Cavey Engine"
-				}, 
+				},
 				" - uniquely designed to handle massive voxel worlds.",
 			},
-			p "Cave systems generate without seams, lighting stays smooth as you move, and the simulation handles whatever you throw at it.",
-
-			h2 "Watch Cavey get built.",
 			p_box {
 				"Cavey is being developed openly ",
 				a {
@@ -120,7 +116,7 @@ return function(
 					text = "View the roadmap"
 				}
 			}
-			
+
 		}
 	}
 end
